@@ -1,0 +1,410 @@
+[
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/servicelogin",
+        "destination_domain": "accounts.google.com",
+        "method": "GET",
+        "resource_type": "document",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/InteractiveLogin?dsh=S1125792528:1762620023313089&ifkv=ARESoU1_3hOtB54zB4tMKZ4OnZwLVZyuY2S7dL3kDW7H5MrMlaAEmUkUAEs_DfYvxhfyl6gezjf-YA",
+        "destination_domain": "accounts.google.com",
+        "method": "GET",
+        "resource_type": "document",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/v3/signin/identifier?dsh=S1125792528%3A1762620023313089&ifkv=ARESoU2dz29EKfb5dq2AJgiqvO6r2z4XtQvF5SecWAZyhdJNx5wY-oMRtaO_Q2sn6mjd_3gkJOx4gQ&flowName=GlifWebSignIn&flowEntry=ServiceLogin",
+        "destination_domain": "accounts.google.com",
+        "method": "GET",
+        "resource_type": "document",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/excm=_b,_tp,identifierview/ed=1/dg=0/wt=2/ujg=1/rs=AOaEmlE6ZDXerwOcOd_pkBnZKb09hKsgRQ/dti=1/m=_b,_tp",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://fonts.gstatic.com/s/googlesans/v62/4UaRrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iq2vgCI.woff2",
+        "destination_domain": "fonts.gstatic.com",
+        "method": "GET",
+        "resource_type": "font",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=_b,_tp/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=byfTOb,lsjVmc,LEikZe",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=LEikZe,_b,_tp,byfTOb,lsjVmc/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=n73qwf,SCuOPb,IZT63,vfuNJf,UUJqVe,ws9Tlc,siKnQd,yGfSdd,mzzZzc,rCcCxc,cciGGe,m9oV,vjKJJ,y5vRwf,DqMihc,K1ZKnb,ziZ8Mc,lkFgGf,mvkUhe,CMcBD,Fndnac,t2srLd,EN3i8d,z0u0L,xiZRqc,L9OGUe,PrPYRd,MpJwZc,cYShmd,hc6Ubd,KUM7Z,inNHtf,oLggrd,WpP9Yc,gJzDyc,lwddkf,SpsfSb,tUnxGc,EFQ78c,xQtZb,zbML3c,zr1jrb,vHEMJe,YTxL4,YHI3We,Uas9Hd,zy0vNb,K0PMbc,MY7mZe,qmdT9,GwYlN,NLiXbe,LDQI",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=CMcBD,DqMihc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,MY7mZe,MpJwZc,NLiXbe,PrPYRd,SCuOPb,SpsfSb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,_b,_tp,byfTOb,cYShmd,cciGGe,gJzDyc,hc6Ubd,inNHtf,lkFgGf,lsjVmc,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,qmdT9,rCcCxc,siKnQd,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,z0u0L,zbML3c,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=ltDFwf,SD8Jgb,rmumx,E87wgc,qPYxq,Tbb4sb,pxq3x,f8Gu1e,soHxf,YgOFye,oqkvIf,yRXbo,bTi8wc,ywOR5c,PHUIyb",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,MY7mZe,MpJwZc,NLiXbe,PHUIyb,PrPYRd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YgOFye,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=p3hmRc,LvGhrf,RqjULd",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,PHUIyb,PrPYRd,RqjULd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YgOFye,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=ZwDk9d,RMhBfe",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,PHUIyb,PrPYRd,RMhBfe,RqjULd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YgOFye,ZwDk9d,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=ZDZcre,w9hDv,A7fCU",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=A7fCU,CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,PHUIyb,PrPYRd,RMhBfe,RqjULd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YgOFye,ZDZcre,ZwDk9d,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,w9hDv,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=iAskyc,ziXSP",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=A7fCU,CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,PHUIyb,PrPYRd,RMhBfe,RqjULd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YgOFye,ZDZcre,ZwDk9d,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,iAskyc,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,w9hDv,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziXSP,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=P6sQOc",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.youtube.com/accounts/CheckConnection?pmpo=https%3A%2F%2Faccounts.google.com&v=-529706512&timestamp=1762620023155",
+        "destination_domain": "accounts.youtube.com",
+        "method": "GET",
+        "resource_type": "document",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/_/bscframe",
+        "destination_domain": "accounts.google.com",
+        "method": "GET",
+        "resource_type": "document",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/v3/signin/_/AccountsSignInUi/data/batchexecute?rpcids=UEkKwb&source-path=%2Fv3%2Fsignin%2Fidentifier&f.sid=-6826151154444378992&bl=boq_identityfrontendauthuiserver_20251104.00_p0&hl=en-US&_reqid=79824&rt=c",
+        "destination_domain": "accounts.google.com",
+        "method": "POST",
+        "resource_type": "xhr",
+        "post_data": "f.req=%5B%5B%5B%22UEkKwb%22%2C%22%5B%5C%22S1125792528%3A1762620023313089%5C%22%5D%22%2Cnull%2C%22generic%22%5D%5D%5D&at=ACnRkCiObQXWh7ULv91d1h6dHCR5%3A1762620023459&"
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/generate_204?wV_zJw",
+        "destination_domain": "accounts.google.com",
+        "method": "GET",
+        "resource_type": "image",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://play.google.com/log?hasfast=true&authuser=0&format=json",
+        "destination_domain": "play.google.com",
+        "method": "POST",
+        "resource_type": "ping",
+        "post_data": "[[1,null,null,null,null,null,null,null,null,null,[null,null,null,null,\"en-US\",null,\"52\",null,[[[\"Not=A?Brand\",\"24\"],[\"Chromium\",\"140\"]],0,\"Windows\",\"19.0.0\",\"x86\",\"\",\"140.0.7339.16\"],[3,0]]],1828,[[\"1762620023396\",null,null,null,null,null,null,\"[[[\\\"/client_streamz/bg/frs\\\",null,[\\\"mk\\\"],[[[[\\\"_\\\"]],[null,1501]]]],[\\\"/client_streamz/bg/ec\\\",null,[\\\"en\\\",\\\"mk\\\"],[[[[\\\"t\\\"],[\\\"_\\\"]],[1]],[[[\\\"n\\\"],[\\\"_\\\"]],[1]]]],[\\\"/client_streamz/bg/el\\\",null,[\\\"en\\\",\\\"mk\\\"],[[[[\\\"t\\\"],[\\\"_\\\"]],[null,110.39999997615814]],[[[\\\"n\\\"],[\\\"_\\\"]],[null,49.89999997615814]]]]]]\",null,null,null,null,null,null,-19800,null,null,null,null,null,1]],\"1762620023397\"]"
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=A7fCU,CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,P6sQOc,PHUIyb,PrPYRd,RMhBfe,RqjULd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YgOFye,ZDZcre,ZwDk9d,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,iAskyc,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,w9hDv,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziXSP,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=wg1P6b",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://play.google.com/log?hasfast=true&authuser=0&format=json",
+        "destination_domain": "play.google.com",
+        "method": "POST",
+        "resource_type": "ping",
+        "post_data": "[[1,null,null,null,null,null,null,null,null,null,[null,null,null,null,\"en-US\",null,\"52\",null,[[[\"Not=A?Brand\",\"24\"],[\"Chromium\",\"140\"]],0,\"Windows\",\"19.0.0\",\"x86\",\"\",\"140.0.7339.16\"],[3,0]]],1828,[[\"1762620023407\",null,null,null,null,null,null,\"[[[\\\"/client_streamz/bg/ec\\\",null,[\\\"en\\\",\\\"mk\\\"],[[[[\\\"t\\\"],[\\\"_\\\"]],[1]]]],[\\\"/client_streamz/bg/el\\\",null,[\\\"en\\\",\\\"mk\\\"],[[[[\\\"t\\\"],[\\\"_\\\"]],[null,197.5]]]]]]\",null,null,null,null,null,null,-19800,null,null,null,null,null,1]],\"1762620023407\"]"
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=A7fCU,CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,P6sQOc,PHUIyb,PrPYRd,RMhBfe,RqjULd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YgOFye,ZDZcre,ZwDk9d,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,iAskyc,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,w9hDv,wg1P6b,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziXSP,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=Wt6vjf,hhhU8,FCpbqb,WhJNk",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/v3/signin/_/AccountsSignInUi/browserinfo?f.sid=-6826151154444378992&bl=boq_identityfrontendauthuiserver_20251104.00_p0&hl=en-US&_reqid=179824&rt=j",
+        "destination_domain": "accounts.google.com",
+        "method": "POST",
+        "resource_type": "xhr",
+        "post_data": "f.req=%5B9%2C1%2C1.0000000149011612%2C%5Bnull%2C720%2C1280%5D%2C%5Bnull%2C720%2C1280%5D%2C%5B1%2C1%2Cnull%2C1%5D%2C%5B0%2C2%2C2%5D%5D&at=ACnRkCiObQXWh7ULv91d1h6dHCR5%3A1762620023459&"
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/v3/signin/_/AccountsSignInUi/data/batchexecute?rpcids=MI613e&source-path=%2Fv3%2Fsignin%2Fidentifier&f.sid=-6826151154444378992&bl=boq_identityfrontendauthuiserver_20251104.00_p0&hl=en-US&_reqid=279824&rt=c",
+        "destination_domain": "accounts.google.com",
+        "method": "POST",
+        "resource_type": "xhr",
+        "post_data": "f.req=%5B%5B%5B%22MI613e%22%2C%22%5Bnull%2C%5C%22testuser%40gmail.com%5C%22%2C1%2Cnull%2Cnull%2C1%2C1%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5C%22%5C%22%2C%5C%22IN%5C%22%2Cnull%2C%5B%5C%22youtube%3A197%5C%22%2C%5C%22youtube%5C%22%2C1%5D%2Cnull%2Cnull%2Cnull%2Cnull%2C7%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5C%22S1125792528%3A1762620023313089%5C%22%2C%5Bnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C1%2C0%2C1%2C%5C%22%5C%22%2Cnull%2Cnull%2C1%2C1%2C2%5D%2C%5B%5B%5C%22identity-signin-identifier%5C%22%2C%5C%22!29il2IDNAAZN0wvCbdNCJmYQvVJQy3Q7ADQBEArZ1GnNFvQ69J33OlBMqV24kW1eT9dRwGOgx3hXFmIijsm0Iu49KY3xIDJkBM6XvqVpAgAAABhSAAAAMWgBB34ASgNheVFQUOwGpkXaqU1wK1ZnHKvZny_ccAOznJbamZFWchm5bvC90PmNxJPBJYSyz2zFOY9d3SRV9yXzZQpZ-9HU8JVijLW_L-DYmQO6SeYeN7oOxKEEGcQwtqJnRWcXv-5opRW4Di8_A9qbUKZO3f1ZfbhMivZyfZI5B_YFTbHL91xGRfI-KUNxRFAyVRSh711PXS7ItQXiLviEXqEQ2Qh1iGi8J0S05BBIOMbvM701dRA8oacFaMWmVkDtayisAiZV8F-bQLi50OxIHIRtn36sSVTZ_zsf9U3guDNDR5aNKphxT-S2jIv24o3T02XweSK78CyDXiwNE_q6WHBQLjXYaQFzaqnAV2oV_p1poWIC44Ll12z-2WK2R5zwB1Zuid6gql7LN2EPA0TX84LHRFM2QsHKLzpC_OLHrycBuc8MielivCLnhuP5WyH7q5es7kGZOz5dztFzYtOnyarJAkCb4kqxPoIgA1Vbh75dGm8KCCtvGkIOpm6c2rL2ZY5yF4EptpL3NwWUqpwYeBjcUF1oEaDaMEVmIHMUnYc5htrVwvB_H9uF7N8XZ-s6tRjvyp_lbmFCbJSpdIVVZc3_dCsr__G1tsThbDK2wU4OAobVSiOpHQIVwjgwsAe6VG_wm-0nZlFXXnpdWQRoTB1lyQcg2VyEvqSu4PDBVvPFItUTNZiFKlyCHs8Pei-ACYQW3Rkkao4s5lS2-IEyjfW0ys0euiN_CjM8D94u1EQ2fstSccPKGpa631LaKzKcyXD3Z4CxTXAAr86Gn_L7EfQFTfPv1jN9cOp1o_lA2z5uHl-3-Iil4nMkwbJcoIkIiCdkRybzCKylRGxx9m1Yd2NTZuXoe61inMc0En09l2GL2NU4L_RzVhNi4tlzmfMS9k0Qoqp4MIPhosIY1gJ_mOc-GAwi7EFInQkzDABo5t6vh8dQfes3m0tCsvwAq5vZvdw-htOogzZq3cTGTv_Y7WDwLyVWUvZnf1_ejrQZrgqp57znbanKOEug_LDi_eXLZ9elNSo7MpeX50meWTuWmJyK5QbN1SF0FBLh53lfMYuc24jFR7B0WQd8uznohTeO4qO_bYl0j0QWOkt1bzdhNU9U55TfUppkzLWoWsXrtqjFgB2Zb9s2draXbcCFGr15WiGdU79XbflWoEZqz_MtoaK4r4rSQQqblFqiR9NLJPLCZEY_PFqH3v0yVK6103EhfUlJp1m_X9mUFdQ5kfX3S5Hp7axp_Hlc6T0ICISH2gJ3kVH-Ci3A1gaPvkTLTZ_k-xfJR_08J4GOVEFraRrgggtR9-HbqjmOd9KKGNREBzyKGzSzG7XWpsNAypAUjy2auZjBmZwaX7e7ywts-FagCJHiYlZY0YuP3ImC%5C%22%5D%5D%2C%5B%5B%5D%2C%5Bnull%2Cnull%2C%5C%22S1125792528%3A1762620023313089%5C%22%2C%5C%22ServiceLogin%5C%22%2Cnull%2Cnull%2C%5B%5B%5C%22dsh%5C%22%2C%5C%22S1125792528%3A1762620023313089%5C%22%5D%2C%5B%5C%22ifkv%5C%22%2C%5C%22ARESoU2dz29EKfb5dq2AJgiqvO6r2z4XtQvF5SecWAZyhdJNx5wY-oMRtaO_Q2sn6mjd_3gkJOx4gQ%5C%22%5D%2C%5B%5C%22flowName%5C%22%2C%5C%22GlifWebSignIn%5C%22%5D%2C%5B%5C%22flowEntry%5C%22%2C%5C%22ServiceLogin%5C%22%5D%5D%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5D%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5D%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5D%2Cnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5B%5D%5D%2Cnull%2Cnull%2Cnull%2C%5Bnull%2Cnull%2Cnull%2Cnull%2Cnull%2C%5Bnull%2C%5B%5B%5C%22dsh%5C%22%2C%5B%5C%22S1125792528%3A1762620023313089%5C%22%5D%5D%2C%5B%5C%22ifkv%5C%22%2C%5B%5C%22ARESoU2dz29EKfb5dq2AJgiqvO6r2z4XtQvF5SecWAZyhdJNx5wY-oMRtaO_Q2sn6mjd_3gkJOx4gQ%5C%22%5D%5D%2C%5B%5C%22flowName%5C%22%2C%5B%5C%22GlifWebSignIn%5C%22%5D%5D%2C%5B%5C%22flowEntry%5C%22%2C%5B%5C%22ServiceLogin%5C%22%5D%5D%5D%5D%2Cnull%2C%5C%22S1125792528%3A1762620023313089%5C%22%2Cnull%2Cnull%2C%5B%5D%5D%5D%5D%5D%22%2Cnull%2C%22generic%22%5D%5D%5D&at=ACnRkCiObQXWh7ULv91d1h6dHCR5%3A1762620023459&"
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=A7fCU,CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,FCpbqb,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,P6sQOc,PHUIyb,PrPYRd,RMhBfe,RqjULd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WhJNk,WpP9Yc,Wt6vjf,YHI3We,YTxL4,YgOFye,ZDZcre,ZwDk9d,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,hhhU8,iAskyc,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,w9hDv,wg1P6b,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziXSP,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=sOXFj,q0xTif,Uf9u1",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/v3/signin/_/AccountsSignInUi/data/batchexecute?rpcids=Aho3hb%2CrmzYpe&source-path=%2Fv3%2Fsignin%2Frejected&f.sid=-6826151154444378992&bl=boq_identityfrontendauthuiserver_20251104.00_p0&hl=en-US&_reqid=379824&rt=c",
+        "destination_domain": "accounts.google.com",
+        "method": "POST",
+        "resource_type": "xhr",
+        "post_data": "f.req=%5B%5B%5B%22Aho3hb%22%2C%22%5B%5C%22AbX35a8y6bFORWZU3DCpL87PYXu2WMSF7eYlBliGZlkF-lu4eZ6HvwOIrg%5C%22%5D%22%2Cnull%2C%221%22%5D%2C%5B%22rmzYpe%22%2C%22%5B46%2C%5C%22le%5C%22%2C%5C%22https%3A%2F%2Faccounts.google.com%2Fsignin%2Frecovery%3FflowName%3DGlifWebSignIn%5C%22%2Cnull%2Cnull%2C1%2C%5C%22testuser%40gmail.com%5C%22%2C%5Bnull%2C%5Bnull%2Cnull%2C%5C%22https%3A%2F%2Faccounts.google.com%2FLogout%3Fcontinue%3Dhttps%3A%2F%2Faccounts.google.com%2Frestart%3Fdsh%253DS1125792528%3A1762620023313089%2526flowEntry%253DServiceLogin%2526flowName%253DGlifWebSignIn%2526ifkv%253DARESoU2dz29EKfb5dq2AJgiqvO6r2z4XtQvF5SecWAZyhdJNx5wY-oMRtaO_Q2sn6mjd_3gkJOx4gQ%5C%22%5D%5D%5D%22%2Cnull%2C%222%22%5D%5D%5D&at=ACnRkCiObQXWh7ULv91d1h6dHCR5%3A1762620023459&"
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=A7fCU,CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,FCpbqb,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,P6sQOc,PHUIyb,PrPYRd,RMhBfe,RqjULd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,Uf9u1,WhJNk,WpP9Yc,Wt6vjf,YHI3We,YTxL4,YgOFye,ZDZcre,ZwDk9d,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,hhhU8,iAskyc,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,q0xTif,qPYxq,qmdT9,rCcCxc,rmumx,sOXFj,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,w9hDv,wg1P6b,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziXSP,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=SDMP6",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=A7fCU,CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,FCpbqb,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,P6sQOc,PHUIyb,PrPYRd,RMhBfe,RqjULd,SCuOPb,SD8Jgb,SDMP6,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,Uf9u1,WhJNk,WpP9Yc,Wt6vjf,YHI3We,YTxL4,YgOFye,ZDZcre,ZwDk9d,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,hhhU8,iAskyc,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,q0xTif,qPYxq,qmdT9,rCcCxc,rmumx,sOXFj,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,w9hDv,wg1P6b,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziXSP,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=nKuFpb",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/restart?dsh=S1125792528%3A1762620023313089&flowEntry=ServiceLogin&flowName=GlifWebSignIn&ifkv=ARESoU2dz29EKfb5dq2AJgiqvO6r2z4XtQvF5SecWAZyhdJNx5wY-oMRtaO_Q2sn6mjd_3gkJOx4gQ",
+        "destination_domain": "accounts.google.com",
+        "method": "GET",
+        "resource_type": "document",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/restart?dsh=S1125792528%3A1762620023313089&flowEntry=ServiceLogin&flowName=GlifWebSignIn&ifkv=ARESoU2dz29EKfb5dq2AJgiqvO6r2z4XtQvF5SecWAZyhdJNx5wY-oMRtaO_Q2sn6mjd_3gkJOx4gQ",
+        "destination_domain": "accounts.google.com",
+        "method": "GET",
+        "resource_type": "document",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/restart?dsh=S1125792528%3A1762620023313089&flowEntry=ServiceLogin&flowName=GlifWebSignIn&ifkv=ARESoU2dz29EKfb5dq2AJgiqvO6r2z4XtQvF5SecWAZyhdJNx5wY-oMRtaO_Q2sn6mjd_3gkJOx4gQ",
+        "destination_domain": "accounts.google.com",
+        "method": "GET",
+        "resource_type": "document",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/ServiceLogin?flowEntry=ServiceLogin&flowName=GlifWebSignIn&ifkv=ARESoU2dz29EKfb5dq2AJgiqvO6r2z4XtQvF5SecWAZyhdJNx5wY-oMRtaO_Q2sn6mjd_3gkJOx4gQ",
+        "destination_domain": "accounts.google.com",
+        "method": "GET",
+        "resource_type": "document",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/InteractiveLogin?flowEntry=ServiceLogin&flowName=GlifWebSignIn&ifkv=ARESoU2dz29EKfb5dq2AJgiqvO6r2z4XtQvF5SecWAZyhdJNx5wY-oMRtaO_Q2sn6mjd_3gkJOx4gQ&dsh=S-1087416744:1762620031253192",
+        "destination_domain": "accounts.google.com",
+        "method": "GET",
+        "resource_type": "document",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/v3/signin/identifier?dsh=S-1087416744%3A1762620031253192&flowEntry=ServiceLogin&flowName=GlifWebSignIn&ifkv=ARESoU3-UPUy_EAPzEeWKveqV3Kwjk3PWFaOZJaFmJQpY1dVq4TYkCno0tdb1i_2gXe6Q7xBdZkvwA",
+        "destination_domain": "accounts.google.com",
+        "method": "GET",
+        "resource_type": "document",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/excm=_b,_tp,identifierview/ed=1/dg=0/wt=2/ujg=1/rs=AOaEmlE6ZDXerwOcOd_pkBnZKb09hKsgRQ/dti=1/m=_b,_tp",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://fonts.gstatic.com/s/googlesans/v62/4UaRrENHsxJlGDuGo1OIlJfC6l_24rlCK1Yo_Iq2vgCI.woff2",
+        "destination_domain": "fonts.gstatic.com",
+        "method": "GET",
+        "resource_type": "font",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=_b,_tp/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=byfTOb,lsjVmc,LEikZe",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=LEikZe,_b,_tp,byfTOb,lsjVmc/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=n73qwf,SCuOPb,IZT63,vfuNJf,UUJqVe,ws9Tlc,siKnQd,yGfSdd,mzzZzc,rCcCxc,cciGGe,m9oV,vjKJJ,y5vRwf,DqMihc,K1ZKnb,ziZ8Mc,lkFgGf,mvkUhe,CMcBD,Fndnac,t2srLd,EN3i8d,z0u0L,xiZRqc,L9OGUe,PrPYRd,MpJwZc,cYShmd,hc6Ubd,KUM7Z,inNHtf,oLggrd,WpP9Yc,gJzDyc,lwddkf,SpsfSb,tUnxGc,EFQ78c,xQtZb,zbML3c,zr1jrb,vHEMJe,YTxL4,YHI3We,Uas9Hd,zy0vNb,K0PMbc,MY7mZe,qmdT9,GwYlN,NLiXbe,LDQI",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=CMcBD,DqMihc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,MY7mZe,MpJwZc,NLiXbe,PrPYRd,SCuOPb,SpsfSb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,_b,_tp,byfTOb,cYShmd,cciGGe,gJzDyc,hc6Ubd,inNHtf,lkFgGf,lsjVmc,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,qmdT9,rCcCxc,siKnQd,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,z0u0L,zbML3c,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=ltDFwf,SD8Jgb,rmumx,E87wgc,qPYxq,Tbb4sb,pxq3x,f8Gu1e,soHxf,YgOFye,oqkvIf,yRXbo,bTi8wc,ywOR5c,PHUIyb",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,MY7mZe,MpJwZc,NLiXbe,PHUIyb,PrPYRd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YgOFye,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=p3hmRc,LvGhrf,RqjULd",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,PHUIyb,PrPYRd,RqjULd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YgOFye,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=ZwDk9d,RMhBfe",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,PHUIyb,PrPYRd,RMhBfe,RqjULd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YgOFye,ZwDk9d,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=ZDZcre,w9hDv,A7fCU",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=A7fCU,CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,PHUIyb,PrPYRd,RMhBfe,RqjULd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YgOFye,ZDZcre,ZwDk9d,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,w9hDv,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=iAskyc,ziXSP",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=A7fCU,CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,PHUIyb,PrPYRd,RMhBfe,RqjULd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YgOFye,ZDZcre,ZwDk9d,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,iAskyc,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,w9hDv,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziXSP,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=P6sQOc",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.youtube.com/accounts/CheckConnection?pmpo=https%3A%2F%2Faccounts.google.com&v=-959844592&timestamp=1762620030991",
+        "destination_domain": "accounts.youtube.com",
+        "method": "GET",
+        "resource_type": "document",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/_/bscframe",
+        "destination_domain": "accounts.google.com",
+        "method": "GET",
+        "resource_type": "document",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/v3/signin/_/AccountsSignInUi/data/batchexecute?rpcids=UEkKwb&source-path=%2Fv3%2Fsignin%2Fidentifier&f.sid=-3615630427107546914&bl=boq_identityfrontendauthuiserver_20251104.00_p0&hl=en-US&_reqid=79832&rt=c",
+        "destination_domain": "accounts.google.com",
+        "method": "POST",
+        "resource_type": "xhr",
+        "post_data": "f.req=%5B%5B%5B%22UEkKwb%22%2C%22%5B%5C%22S-1087416744%3A1762620031253192%5C%22%5D%22%2Cnull%2C%22generic%22%5D%5D%5D&at=ACnRkCjWa1FDW9nR9PiMTBY-OsF6%3A1762620031416&"
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://accounts.google.com/generate_204?mlM5ww",
+        "destination_domain": "accounts.google.com",
+        "method": "GET",
+        "resource_type": "image",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://play.google.com/log?hasfast=true&authuser=0&format=json",
+        "destination_domain": "play.google.com",
+        "method": "POST",
+        "resource_type": "ping",
+        "post_data": "[[1,null,null,null,null,null,null,null,null,null,[null,null,null,null,\"en-US\",null,\"52\",null,[[[\"Not=A?Brand\",\"24\"],[\"Chromium\",\"140\"]],0,\"Windows\",\"19.0.0\",\"x86\",\"\",\"140.0.7339.16\"],[3,0]]],1828,[[\"1762620031198\",null,null,null,null,null,null,\"[[[\\\"/client_streamz/bg/ec\\\",null,[\\\"en\\\",\\\"mk\\\"],[[[[\\\"t\\\"],[\\\"_\\\"]],[1]]]],[\\\"/client_streamz/bg/el\\\",null,[\\\"en\\\",\\\"mk\\\"],[[[[\\\"t\\\"],[\\\"_\\\"]],[null,159]]]]]]\",null,null,null,null,null,null,-19800,null,null,null,null,null,1]],\"1762620031199\"]"
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://play.google.com/log?hasfast=true&authuser=0&format=json",
+        "destination_domain": "play.google.com",
+        "method": "POST",
+        "resource_type": "ping",
+        "post_data": "[[1,null,null,null,null,null,null,null,null,null,[null,null,null,null,\"en-US\",null,\"52\",null,[[[\"Not=A?Brand\",\"24\"],[\"Chromium\",\"140\"]],0,\"Windows\",\"19.0.0\",\"x86\",\"\",\"140.0.7339.16\"],[3,0]]],1828,[[\"1762620031200\",null,null,null,null,null,null,\"[[[\\\"/client_streamz/bg/ec\\\",null,[\\\"en\\\",\\\"mk\\\"],[[[[\\\"t\\\"],[\\\"_\\\"]],[1]]]],[\\\"/client_streamz/bg/el\\\",null,[\\\"en\\\",\\\"mk\\\"],[[[[\\\"t\\\"],[\\\"_\\\"]],[null,186.59999990463257]]]]]]\",null,null,null,null,null,null,-19800,null,null,null,null,null,1]],\"1762620031200\"]"
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=A7fCU,CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,P6sQOc,PHUIyb,PrPYRd,RMhBfe,RqjULd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WpP9Yc,YHI3We,YTxL4,YgOFye,ZDZcre,ZwDk9d,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,iAskyc,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,w9hDv,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziXSP,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=Wt6vjf,hhhU8,FCpbqb,WhJNk",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    },
+    {
+        "source_url": "https://accounts.google.com/servicelogin",
+        "destination_url": "https://www.gstatic.com/_/mss/boq-identity/_/js/k=boq-identity.AccountsSignInUi.en_US.lcSkzeGfY6I.es5.O/ck=boq-identity.AccountsSignInUi.x3CVxlAtblY.L.B1.O/am=iQ8AMDE8GUBrACBA_P-TNri3QBIQMgAAAAAAAAAAYAMAIOsYAAQ/d=1/exm=A7fCU,CMcBD,DqMihc,E87wgc,EFQ78c,EN3i8d,FCpbqb,Fndnac,GwYlN,IZT63,K0PMbc,K1ZKnb,KUM7Z,L9OGUe,LDQI,LEikZe,LvGhrf,MY7mZe,MpJwZc,NLiXbe,P6sQOc,PHUIyb,PrPYRd,RMhBfe,RqjULd,SCuOPb,SD8Jgb,SpsfSb,Tbb4sb,UUJqVe,Uas9Hd,WhJNk,WpP9Yc,Wt6vjf,YHI3We,YTxL4,YgOFye,ZDZcre,ZwDk9d,_b,_tp,bTi8wc,byfTOb,cYShmd,cciGGe,f8Gu1e,gJzDyc,hc6Ubd,hhhU8,iAskyc,inNHtf,lkFgGf,lsjVmc,ltDFwf,lwddkf,m9oV,mvkUhe,mzzZzc,n73qwf,oLggrd,oqkvIf,p3hmRc,pxq3x,qPYxq,qmdT9,rCcCxc,rmumx,siKnQd,soHxf,t2srLd,tUnxGc,vHEMJe,vfuNJf,vjKJJ,w9hDv,ws9Tlc,xQtZb,xiZRqc,y5vRwf,yGfSdd,yRXbo,ywOR5c,z0u0L,zbML3c,ziXSP,ziZ8Mc,zr1jrb,zy0vNb/excm=_b,_tp,identifierview/ed=1/wt=2/ujg=1/rs=AOaEmlH1IoYPTmLIC-kfcUszCmr_nSxYmw/ee=ASJRFf:DAnQ7e;Al0B8:kibjWe;DaIJ8c:iAskyc;EVNhjf:pw70Gc;EkYFhd:GwYlN;EmZ2Bf:zr1jrb;JsbNhc:Xd8iUd;K5nYTd:ZDZcre;LBgRLc:XVMNvd;Me32dd:MEeYgc;NJ1rfe:yGfSdd;NPKaK:PVlQOd;NSEoX:lazG7b;Pjplud:EEDORb;QGR0gd:Mlhmy;SMDL4c:K0PMbc;SNUn3:ZwDk9d;ScI3Yc:e7Hzgb;UpnZUd:nnwwYc;Uvc8o:VDovNc;XdiAjb:NLiXbe;YIZmRd:A1yn5d;a56pNe:JEfCwb;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;nTuGK:JKNPM;oGtAuc:sOXFj;oSUNyd:K0PMbc;oXZmbc:tUnxGc;pXdRYb:L9OGUe;qafBPd:yDVVkb;qddgKe:xQtZb;sHdTOe:nSePib;vNjB7d:YTxL4;wR5FRb:siKnQd;wc73nd:kqeOEd;yxTchf:KUM7Z/dti=1/m=wg1P6b",
+        "destination_domain": "www.gstatic.com",
+        "method": "GET",
+        "resource_type": "script",
+        "post_data": null
+    }
+]

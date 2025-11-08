@@ -1,0 +1,63 @@
+{
+    "directed": false,
+    "multigraph": false,
+    "graph": {},
+    "nodes": [
+        {
+            "type": "Main Site",
+            "color": "#3498db",
+            "size": 30,
+            "id": "accounts.google.com"
+        },
+        {
+            "type": "Other Third-Party Service",
+            "color": "#95a5a6",
+            "size": 10,
+            "id": "www.gstatic.com"
+        },
+        {
+            "type": "Other Third-Party Service",
+            "color": "#95a5a6",
+            "size": 10,
+            "id": "fonts.gstatic.com"
+        },
+        {
+            "type": "Other Third-Party Service",
+            "color": "#95a5a6",
+            "size": 10,
+            "id": "accounts.youtube.com"
+        },
+        {
+            "type": "First-Party",
+            "color": "#3498db",
+            "size": 20,
+            "id": "play.google.com"
+        }
+    ],
+    "links": [
+        {
+            "relationship": "Other Third-Party Service",
+            "weight": 1,
+            "source": "accounts.google.com",
+            "target": "www.gstatic.com"
+        },
+        {
+            "relationship": "Other Third-Party Service",
+            "weight": 1,
+            "source": "accounts.google.com",
+            "target": "fonts.gstatic.com"
+        },
+        {
+            "relationship": "Other Third-Party Service",
+            "weight": 1,
+            "source": "accounts.google.com",
+            "target": "accounts.youtube.com"
+        },
+        {
+            "relationship": "First-Party",
+            "weight": 1,
+            "source": "accounts.google.com",
+            "target": "play.google.com"
+        }
+    ]
+}

@@ -1,0 +1,67 @@
+source_url,destination_domain,classification
+https://www.nytimes.com,www.nytimes.com,First-Party
+https://www.nytimes.com,static01.nyt.com,Other Third-Party Service
+https://www.nytimes.com,g1.nyt.com,Other Third-Party Service
+https://www.nytimes.com,www.datadoghq-browser-agent.com,Other Third-Party Service
+https://www.nytimes.com,static.nytimes.com,Other Third-Party Service
+https://www.nytimes.com,www.googletagmanager.com,Other Third-Party Service
+https://www.nytimes.com,a.et.nytimes.com,Other Third-Party Service
+https://www.nytimes.com,eg.nytimes.com,Other Third-Party Service
+https://www.nytimes.com,samizdat-graphql.nytimes.com,Other Third-Party Service
+https://www.nytimes.com,securepubads.g.doubleclick.net,Other Third-Party Service
+https://www.nytimes.com,als-svc.nytimes.com,Ad/Analytics Tracker (High Risk)
+https://www.nytimes.com,rumcdn.geoedge.be,Content Delivery Network (CDN)
+https://www.nytimes.com,warp.media.net,Other Third-Party Service
+https://www.nytimes.com,c.amazon-adsystem.com,Other Third-Party Service
+https://www.nytimes.com,launchpad-wrapper.privacymanager.io,Other Third-Party Service
+https://www.nytimes.com,vp.nyt.com,Other Third-Party Service
+https://www.nytimes.com,launchpad.privacymanager.io,Other Third-Party Service
+https://www.nytimes.com,dd.nytimes.com,Ad/Analytics Tracker (High Risk)
+https://www.nytimes.com,sb.scorecardresearch.com,Other Third-Party Service
+https://www.nytimes.com,purr.nytimes.com,Other Third-Party Service
+https://www.nytimes.com,a.nytimes.com,Other Third-Party Service
+https://www.nytimes.com,static01.nytimes.com,Other Third-Party Service
+https://www.nytimes.com,,Other Third-Party Service
+https://www.nytimes.com,hbx.media.net,Other Third-Party Service
+https://www.nytimes.com,gum.criteo.com,Other Third-Party Service
+https://www.nytimes.com,browser-intake-datadoghq.com,Ad/Analytics Tracker (High Risk)
+https://www.nytimes.com,config.aps.amazon-adsystem.com,Other Third-Party Service
+https://www.nytimes.com,aax.amazon-adsystem.com,Other Third-Party Service
+https://www.nytimes.com,rtb.openx.net,Other Third-Party Service
+https://www.nytimes.com,fastlane.rubiconproject.com,Other Third-Party Service
+https://www.nytimes.com,tlx.3lift.com,Other Third-Party Service
+https://www.nytimes.com,grid-bidder.criteo.com,Other Third-Party Service
+https://www.nytimes.com,htlb.casalemedia.com,Other Third-Party Service
+https://www.nytimes.com,prebid.media.net,Other Third-Party Service
+https://www.nytimes.com,static.chartbeat.com,Other Third-Party Service
+https://www.nytimes.com,a1.nyt.com,Other Third-Party Service
+https://www.nytimes.com,cdn.brandmetrics.com,Content Delivery Network (CDN)
+https://www.nytimes.com,geo.privacymanager.io,Other Third-Party Service
+https://www.nytimes.com,hbopenbid.pubmatic.com,Other Third-Party Service
+https://www.nytimes.com,p.rfihub.com,Other Third-Party Service
+https://www.nytimes.com,bh.contextweb.com,Other Third-Party Service
+https://www.nytimes.com,match.adsrvr.org,Other Third-Party Service
+https://www.nytimes.com,x.bidswitch.net,Other Third-Party Service
+https://www.nytimes.com,medianet-match.dotomi.com,Other Third-Party Service
+https://www.nytimes.com,creativecdn.com,Content Delivery Network (CDN)
+https://www.nytimes.com,match.deepintent.com,Other Third-Party Service
+https://www.nytimes.com,rtb.mfadsrvr.com,Other Third-Party Service
+https://www.nytimes.com,sync.1rx.io,Other Third-Party Service
+https://www.nytimes.com,s.amazon-adsystem.com,Other Third-Party Service
+https://www.nytimes.com,7d843fdff2a744e11591a9ae7c1cb68f.safeframe.googlesyndication.com,Other Third-Party Service
+https://www.nytimes.com,pnytimes.chartbeat.net,Other Third-Party Service
+https://www.nytimes.com,collector.brandmetrics.com,Other Third-Party Service
+https://www.nytimes.com,ad.doubleclick.net,Other Third-Party Service
+https://www.nytimes.com,5290727.fls.doubleclick.net,Other Third-Party Service
+https://www.nytimes.com,cs.media.net,Other Third-Party Service
+https://www.nytimes.com,ups.analytics.yahoo.com,Other Third-Party Service
+https://www.nytimes.com,contextual.media.net,Other Third-Party Service
+https://www.nytimes.com,fonts.googleapis.com,Other Third-Party Service
+https://www.nytimes.com,tpc.googlesyndication.com,Other Third-Party Service
+https://www.nytimes.com,pagead2.googlesyndication.com,Other Third-Party Service
+https://www.nytimes.com,adservice.google.com,Other Third-Party Service
+https://www.nytimes.com,fonts.gstatic.com,Other Third-Party Service
+https://www.nytimes.com,cdn.doubleverify.com,Content Delivery Network (CDN)
+https://www.nytimes.com,nyt-dti-prd-staticjs.storage.googleapis.com,Other Third-Party Service
+https://www.nytimes.com,hbxlp.media.net,Other Third-Party Service
+https://www.nytimes.com,tps.doubleverify.com,Other Third-Party Service
