@@ -9,199 +9,36 @@
             --primary-color: #2c3e50;
             --accent-color: #3498db;
             --danger-color: #e74c3c;
-            --success-color: #2ecc71;
-            --warning-color: #f1c40f;
+            --bg: #fafafa;
         }
-
-        body {
-            margin: 0;
-            font-family: 'Segoe UI', Arial, sans-serif;
-            background-color: #f8f9fa;
-            color: var(--primary-color);
-        }
-
-        .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 20px;
-        }
-
-        .header {
-            text-align: center;
-            margin-bottom: 30px;
-            padding: 20px;
-            background: white;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-            border-radius: 8px;
-        }
-
-        h1 {
-            color: var(--primary-color);
-            margin: 0;
-            font-size: 2em;
-        }
-
-        .controls {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            margin-bottom: 20px;
-            padding: 15px;
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-
-        .control-group {
-            display: flex;
-            align-items: center;
-            gap: 15px;
-        }
-
-        select, button {
-            padding: 8px 15px;
-            border: 1px solid #ddd;
-            border-radius: 4px;
-            font-size: 14px;
-            background: white;
-            cursor: pointer;
-            transition: all 0.3s ease;
-        }
-
-        select:hover, button:hover {
-            border-color: var(--accent-color);
-        }
-
-        button {
-            background: var(--accent-color);
-            color: white;
-            border: none;
-        }
-
-        button:hover {
-            background: #2980b9;
-        }
-
-        #chart-container {
-            position: relative;
-            background: white;
-            border-radius: 8px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-            overflow: hidden;
-            height: 700px;
-        }
-
-        #chart { 
-            width: 100%;
-            height: 100%;
-            display: block;
-        }
-
-        #graph3d {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            display: none;
-            background: white;
-        }
-
-        .graph3d-controls {
-            position: absolute;
-            top: 20px;
-            left: 20px;
-            z-index: 100;
-            background: rgba(255, 255, 255, 0.9);
-            padding: 10px;
-            border-radius: 4px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-
-        .graph3d-controls button {
-            margin: 0 5px;
-            padding: 5px 10px;
-            background: var(--accent-color);
-            color: white;
-            border: none;
-            border-radius: 4px;
-            cursor: pointer;
-        }
-
-        .graph3d-controls button:hover {
-            background: #2980b9;
-        }
-
-        .tooltip { 
-            position: absolute; 
-            background: rgba(0, 0, 0, 0.8);
-            color: white;
-            padding: 10px 15px;
-            border-radius: 4px;
-            font-size: 14px;
-            pointer-events: none;
-            opacity: 0;
-            z-index: 100;
-            max-width: 300px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.2);
-        }
-
-        .node text { 
-            pointer-events: none; 
-            font-size: 12px; 
-            font-weight: 500;
-            fill: var(--primary-color);
-        }
-
-        .legend {
-            position: absolute;
-            top: 20px;
-            right: 20px;
-            background: white;
-            padding: 15px;
-            border-radius: 4px;
-            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
-        }
-
-        .legend-item {
-            display: flex;
-            align-items: center;
-            margin: 5px 0;
-            font-size: 12px;
-        }
-
-        .legend-color {
-            width: 12px;
-            height: 12px;
-            margin-right: 8px;
-            border-radius: 2px;
-        }
-
-        .link {
-            stroke-opacity: 0.6;
-            transition: stroke-opacity 0.3s;
-        }
-
-        .link:hover {
-            stroke-opacity: 1;
-        }
-
-        .node circle {
-            stroke: white;
-            stroke-width: 2px;
-            transition: all 0.3s;
-        }
-
-        .node:hover circle {
-            stroke: var(--accent-color);
-            stroke-width: 3px;
-        }
+        body { margin:0; font-family: system-ui, Arial, sans-serif; background: var(--bg); color: var(--primary-color); }
+        .container { max-width: 1100px; margin: 0 auto; padding: 16px; }
+        .header h1 { margin: 0 0 12px; font-size: 1.25rem; font-weight: 600; }
+        .controls { display:flex; flex-wrap:wrap; gap:12px; margin-bottom:12px; align-items:center; }
+        .control-group { display:flex; gap:12px; align-items:center; }
+        select, button, input[type=text] { padding:8px 10px; border:1px solid #d0d7de; border-radius:6px; font-size:14px; background:#fff; }
+        button { cursor:pointer; background: var(--accent-color); color:#fff; border:1px solid var(--accent-color); }
+        button:hover { background:#2678b9; }
+        #chart-container { position:relative; border:1px solid #e2e6ea; background:#fff; border-radius:8px; padding:6px; min-height:640px; }
+        #chart { width:100%; height:640px; }
+    #graph3d { position:absolute; top:0; left:0; width:100%; height:640px; display:none; }
+        .tooltip { position:absolute; pointer-events:none; background:#fff; border:1px solid #c9d1d9; border-radius:4px; padding:6px 8px; font-size:12px; box-shadow:0 2px 4px rgba(0,0,0,0.12); opacity:0; transition:opacity .15s; }
+        text { user-select:none; fill:#1f2d3d; }
+        .legend { position:absolute; top:8px; right:8px; background:#ffffffcc; backdrop-filter: blur(4px); padding:8px 10px; border:1px solid #d0d7de; border-radius:6px; font-size:12px; }
+        .legend-title { font-weight:600; margin-bottom:6px; }
+        .legend-item { display:flex; align-items:center; gap:6px; margin:2px 0; }
+        .legend-color { width:12px; height:12px; border-radius:3px; display:inline-block; }
+        .node circle { transition:stroke .15s, r .15s; }
+        .node:hover circle { stroke: var(--accent-color); }
+        .faded { opacity:0.18; }
+        .highlight { outline:2px solid var(--accent-color); }
     </style>
+    
     <script src="https://d3js.org/d3.v7.min.js"></script>
-    <script src="https://unpkg.com/three"></script>
-    <script src="https://unpkg.com/three-spritetext"></script>
-    <script src="https://unpkg.com/3d-force-graph"></script>
-    <script src="https://unpkg.com/force-graph"></script>
+    <!-- 3D dependencies (added per request) -->
+    <script src="https://unpkg.com/three@0.158.0/build/three.min.js"></script>
+    <script src="https://unpkg.com/three-spritetext@1.6.5/dist/three-spritetext.min.js"></script>
+    <script src="https://unpkg.com/3d-force-graph@1.71.4/dist/3d-force-graph.min.js"></script>
 </head>
 <body>
     <div class="container">
@@ -214,14 +51,7 @@
                 <select id="layout-select">
                     <option value="force">Force Layout</option>
                     <option value="radial">Radial Layout</option>
-                    <option value="grid">Grid Layout</option>
                     <option value="3d">3D View</option>
-                </select>
-                <select id="filter-select">
-                    <option value="all">Show All Connections</option>
-                    <option value="trackers">Show Only Trackers</option>
-                    <option value="leaks">Show Data Leaks</option>
-                    <option value="cdn">Show CDN Connections</option>
                 </select>
                 <button id="reset-view">Reset View</button>
             </div>
@@ -233,7 +63,7 @@
                 <input type="text" id="search" placeholder="Search domains..." style="padding: 8px; border-radius: 4px; border: 1px solid #ddd;">
             </div>
         </div>
-
+        
         <div id="chart-container">
             <svg id="chart"></svg>
             <div id="graph3d"></div>
@@ -242,18 +72,9 @@
                 <div class="legend-title">Connection Types</div>
                 <div id="legend-items"></div>
             </div>
-            <div class="graph3d-controls" id="graph3d-controls" style="display: none;">
-                <button id="rotate-left">⟲ Rotate Left</button>
-                <button id="rotate-right">⟳ Rotate Right</button>
-                <button id="zoom-in">🔍+ Zoom In</button>
-                <button id="zoom-out">🔍- Zoom Out</button>
-                <button id="center-view">⌖ Center</button>
-            </div>
         </div>
     </div>
 
     <script src="visualization.js"></script>
-    <script src="helpers.js"></script>
-    <script src="3d-helpers.js"></script>
 </body>
 </html>
